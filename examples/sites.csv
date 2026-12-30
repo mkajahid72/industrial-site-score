@@ -1,0 +1,12 @@
+# SYNTHETIC ILLUSTRATIVE DATA - invented candidate sites for demonstration; not real locations or measurements.
+site,land_cost_usd_m2,dist_highway_km,dist_port_km,dist_rail_km,power_mva,water_m3_day,labour_pool_k,flood_risk_index,parcel_ha,permitting_months
+Site A,38,4.0,62,12,80,18000,410,0.2,240,14
+Site B,22,11.0,140,35,45,9000,180,0.15,520,20
+Site C,55,1.5,28,6,120,25000,650,0.35,130,10
+Site D,18,22.0,210,60,35,12000,95,0.1,800,26
+Site E,31,6.5,95,18,60,14000,320,0.7,300,16
+Site F,27,9.0,120,8,25,7000,240,0.25,350,18
+Site G,44,3.0,45,15,95,21000,520,0.3,180,12
+Site H,15,30.0,320,90,40,6000,60,0.05,1100,30
+Site I,35,7.0,80,22,70,16000,360,0.4,60,15
+Site J,29,5.0,105,10,65,15000,290,0.22,420,22

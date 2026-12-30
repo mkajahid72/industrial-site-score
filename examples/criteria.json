@@ -1,0 +1,75 @@
+{
+  "_note": "SYNTHETIC, ILLUSTRATIVE CONFIGURATION. The criteria, thresholds and pairwise judgements are invented for demonstration and are not recommendations for any real site-selection exercise.",
+  "site_column": "site",
+  "criteria": [
+    {
+      "name": "land_cost_usd_m2",
+      "label": "Land acquisition cost, USD per square metre",
+      "direction": "cost"
+    },
+    {
+      "name": "dist_highway_km",
+      "label": "Road distance to the nearest highway interchange, km",
+      "direction": "cost"
+    },
+    {
+      "name": "dist_port_km",
+      "label": "Road distance to the nearest seaport, km",
+      "direction": "cost",
+      "max": 250
+    },
+    {
+      "name": "dist_rail_km",
+      "label": "Road distance to the nearest rail freight terminal, km",
+      "direction": "cost"
+    },
+    {
+      "name": "power_mva",
+      "label": "Power capacity available at the boundary, MVA",
+      "direction": "benefit",
+      "min": 30
+    },
+    {
+      "name": "water_m3_day",
+      "label": "Water supply available, cubic metres per day",
+      "direction": "benefit"
+    },
+    {
+      "name": "labour_pool_k",
+      "label": "Working-age population within a 45-minute commute, thousands",
+      "direction": "benefit"
+    },
+    {
+      "name": "flood_risk_index",
+      "label": "Flood risk index, 0 (none) to 1 (severe)",
+      "direction": "cost",
+      "max": 0.6
+    },
+    {
+      "name": "parcel_ha",
+      "label": "Contiguous developable area, hectares",
+      "direction": "benefit",
+      "min": 80
+    },
+    {
+      "name": "permitting_months",
+      "label": "Expected entitlement and permitting time, months",
+      "direction": "cost"
+    }
+  ],
+  "weights": {
+    "method": "ahp",
+    "pairwise_matrix": [
+      [1, "1/2", 2, 4, "1/3", 2, 1, "1/2", 3, 3],
+      [null, 1, 3, 5, "1/2", 3, 2, 1, 4, 4],
+      [null, null, 1, 3, "1/4", 1, "1/2", "1/3", 2, 2],
+      [null, null, null, 1, "1/6", "1/3", "1/4", "1/5", "1/2", "1/2"],
+      [null, null, null, null, 1, 4, 3, 2, 5, 5],
+      [null, null, null, null, null, 1, "1/2", "1/3", 2, 2],
+      [null, null, null, null, null, null, 1, "1/2", 3, 3],
+      [null, null, null, null, null, null, null, 1, 4, 4],
+      [null, null, null, null, null, null, null, null, 1, 1],
+      [null, null, null, null, null, null, null, null, null, 1]
+    ]
+  }
+}
