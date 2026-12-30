@@ -34,6 +34,12 @@ This tool makes each step explicit and repeatable:
 It supports a decision; it does not make one. The result is only as sound as
 the criteria, data and judgements supplied.
 
+## Background
+
+Related work by the author: *"An AI-Enhanced Probabilistic Risk Screening Tool
+for Industrial Megasites and Large-Scale Real Estate Developments"* (American
+Journal of Data Science and Analytics, 2026).
+
 ## Install
 
 Requires Python 3.10 or later. The only runtime dependency is `numpy`.
